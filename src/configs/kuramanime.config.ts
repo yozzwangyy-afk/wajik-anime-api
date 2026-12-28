@@ -1,5 +1,5 @@
 const kuramanimeConfig: IAnimeConfig = {
-  baseUrl: "https://kuramanime.ing",
+  baseUrl: "https://v21.kuramanime.bet",
 };
 
 export default kuramanimeConfig;
